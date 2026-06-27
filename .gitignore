@@ -1,0 +1,21 @@
+# Сборки
+*.exe
+*.exe.old
+klad.build.exe
+aeza-balance.exe
+
+# Локальные секреты / конфиги (на всякий случай — в репо им не место)
+aeza_key.txt
+config.json
+known_hosts
+*.log
+
+# IDE / системное
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+
+# Go
+/vendor/
